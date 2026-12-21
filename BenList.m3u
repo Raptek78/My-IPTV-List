@@ -210,7 +210,7 @@ http://194.163.157.137:8080/hls/radioalsace.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/4esQG8H.png" tvg-name="TV Mulhouse" group-title="Chaine tv",TV Mulhouse
 http://194.163.157.137:8080/hls/radiomulhouse.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/TV5_%28logo%29.svg/960px-TV5_%28logo%29.svg.png" tvg-name="TV5 Quebec Canada (1080p)" group-title="Chaine tv",TV5 Quebec Canada (1080p)
-http://23.133.220.149/TV5/index.m3u8
+http://192.99.186.30/stream/192/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/0N64Ddn.png" tvg-name="TV5Monde Africa (720p)" group-title="Chaine tv",TV5Monde Africa (720p)
 http://5.9.121.178:80/tv5monde/index.m3u8
 #EXTINF:-1 tvg-logo="https://psi.tv5monde.com/media/static/default/lives/tv5monde-chef.png" tvg-name="TV5MONDE Chefs (1080p)" group-title="Chaine tv",TV5MONDE Chefs (1080p)
